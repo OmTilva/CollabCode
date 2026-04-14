@@ -1,0 +1,5 @@
+# Ignore AWS credentials file
+aws.txt
+aws-setup.pdf
+docker_aws_credentials.csv
+docker_aws_accessKeys.csv
